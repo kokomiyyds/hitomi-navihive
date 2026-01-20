@@ -1,0 +1,35 @@
+/**
+ * For more details on how to configure Wrangler, refer to:
+ * https://developers.cloudflare.com/workers/wrangler/configuration/
+ */
+{
+    "$schema": "node_modules/wrangler/config-schema.json",
+    "name": "hitomi-navihive",
+    "main": "worker/index.ts",
+    "compatibility_date": "2025-04-05",
+    "compatibility_flags": ["nodejs_compat"],  // 必须启用 Node.js 兼容
+    "assets": {
+        "not_found_handling": "single-page-application"
+    },
+    "observability": {
+        "enabled": true
+    },
+    // D1数据库绑定
+    "d1_databases": [
+        {
+            "binding": "DB",
+            "database_name": "navigation-db",
+            "database_id": "97661fb6-2813-4167-977d-221f26385db7"
+        }
+    ],
+    "vars": {
+        "AUTH_ENABLED": "true",
+        "AUTH_USERNAME": "admin",
+        "AUTH_PASSWORD": "Sdtyyds&&1465A90D2DDE2355447E668CDC722CAD314",
+        "AUTH_SECRET": "9fX$QwP7A!hZ2e@RkM6YB^d#TgL%V4S&c8WJp*U0E"
+    }
+}
+
+
+
+
